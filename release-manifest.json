@@ -1,7 +1,7 @@
 {
     "manifest_version": "1",
     "plugin": "agentbadge",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "protocol": {
         "pull": "v1",
         "registry": "contracts/pull-protocol/capability-registry.v1.json"
@@ -11,6 +11,9 @@
         "php": "8.1"
     },
     "changelog": {
+        "0.1.2": [
+            "Admin UX: buttons now show a spinner and status text while a request runs \u2014 Connect and Send self-report block on a Cloud call, so the wait is visible. Cloud tab documents the WP-Cron cadence (self-report daily, pull jobs ~10 minutes)."
+        ],
         "0.1.1": [
             "Readme corrected to match shipped functionality: per-purpose consent management lives in the AgentBadge dashboard (external service), local scanner runs 16 checks."
         ],
@@ -22,7 +25,8 @@
     "checksums_sha256": {
         "LICENSE": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
         "SECURITY.md": "7daa1c30800158d68610e4a2ad531a58ecae9bc920ff03e9ef658d86cf5300cf",
-        "agentbadge.php": "6418dd482880ff91f16af1fda14ca1c5ac5625a3498747bb13d891c7277e40a4",
+        "agentbadge.php": "510595f20c934ad9581ae4df81d9b11d7dd08363320641dc71b5b441ce3a09fd",
+        "assets/admin.js": "89719fc2eeaa457556067b6de4d9e0ef9d9574150238ce7757367e3191f8d4cf",
         "contracts/CONTRACT.md": "1a3cfe587d17597d1d9f99c9d85ae4d7706c207b0868e760cddef97db3dc1ec0",
         "contracts/fixtures/envelopes/backend-verified.envelope.json": "235ed8a38968a474f19468a9ab5dec25049a18d76a8a662dd9986b333dc919c7",
         "contracts/fixtures/envelopes/derived.envelope.json": "8ced9b2348e03e5afd2794311ee2afbbc3ae1b7102d3c3f25605c851fdf24483",
@@ -48,14 +52,14 @@
         "includes/class-agentbadge-key-store.php": "225aaf021c7105fe5809eb6c89833e39d731e1760aa81056c07d44328ee88900",
         "includes/class-agentbadge-keyset.php": "05f6e94d64f1d5a52c17f46b0e4a6297a16dd5b393609439d5e16c30bdd2ba0b",
         "includes/class-agentbadge-nonce-store.php": "5175a27004c8f7dd2e55d2c08cf09a93152d29f9a1dee02de9409d376aec34b7",
-        "includes/class-agentbadge-plugin.php": "d5b4bae5fdc9bc5a32240f7ec36873db9799de422137d4647bf6b0bed5cc2d38",
+        "includes/class-agentbadge-plugin.php": "1fa5504abadf5304243df7aa9901bc535bc525b6de975b3536053136bce231fa",
         "includes/class-agentbadge-pull-executor.php": "afac920664f1327e82568da6d98b36c8663d769933b1238fa809e802c52ad483",
         "includes/class-agentbadge-pull-runner.php": "4016fc0da9746d40b97c739ac61c07ad746e0dbdb0507f0e4d120066aa395ce1",
         "includes/class-agentbadge-reporter.php": "316168aefedc31faf9cdd5c88335228623a11b2384ad832fb0dc8dc0dd9dee07",
         "includes/class-agentbadge-scanner.php": "228b9d739ed0bbf2085911f5d2ba750daf53076739a9086079e33853f8685452",
-        "readme.txt": "733641941a1afa8bae9a6ee1ee6e991c5a78da7571af78729296625c6141e7c6",
-        "templates/admin-page.php": "bfcbb2f6624aa81d603bcd76d0acbc1a08bf26f9347057e8d5fa445152913c06",
+        "readme.txt": "c50a0db80a052848a21eaaca5ac0d9e7a1918e1335c96c69d3282d25926a0ad0",
+        "templates/admin-page.php": "9fb7058e79cc5fd095fbb01709f4623c499beadbe2f5382e81cead0a94551382",
         "uninstall.php": "e63e2567e2fdba00cee58355cb225632ef5c8944118c619cd071002001342569"
     },
-    "generated_at": "2026-11-27T07:01:37+00:00"
+    "generated_at": "2026-11-30T08:40:40+00:00"
 }
