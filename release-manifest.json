@@ -1,0 +1,61 @@
+{
+    "manifest_version": "1",
+    "plugin": "agentbadge",
+    "version": "0.1.1",
+    "protocol": {
+        "pull": "v1",
+        "registry": "contracts/pull-protocol/capability-registry.v1.json"
+    },
+    "requires": {
+        "wordpress": "6.4",
+        "php": "8.1"
+    },
+    "changelog": {
+        "0.1.1": [
+            "Readme corrected to match shipped functionality: per-purpose consent management lives in the AgentBadge dashboard (external service), local scanner runs 16 checks."
+        ],
+        "0.1.0": [
+            "Initial release: local readiness/exposure scanner, cloud evidence channel, signed pull jobs, attestation verification, local status snapshot."
+        ]
+    },
+    "security_contact": "security@agentbadge.xyz",
+    "checksums_sha256": {
+        "LICENSE": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+        "SECURITY.md": "7daa1c30800158d68610e4a2ad531a58ecae9bc920ff03e9ef658d86cf5300cf",
+        "agentbadge.php": "6418dd482880ff91f16af1fda14ca1c5ac5625a3498747bb13d891c7277e40a4",
+        "contracts/CONTRACT.md": "1a3cfe587d17597d1d9f99c9d85ae4d7706c207b0868e760cddef97db3dc1ec0",
+        "contracts/fixtures/envelopes/backend-verified.envelope.json": "235ed8a38968a474f19468a9ab5dec25049a18d76a8a662dd9986b333dc919c7",
+        "contracts/fixtures/envelopes/derived.envelope.json": "8ced9b2348e03e5afd2794311ee2afbbc3ae1b7102d3c3f25605c851fdf24483",
+        "contracts/fixtures/envelopes/external-observed.envelope.json": "ec6f98e19c07ce1c06a520701f093b6d7c4483a4f64d5e714a0b19519569ec19",
+        "contracts/fixtures/envelopes/plugin-self-reported.envelope.json": "94c0ab3948ebbcc68d9ea75455e43c094a177361695588e0bc9e42df986c2973",
+        "contracts/fixtures/legacy/agentbadge-report.json": "ec4bffd38de90dec6e1b2b9ed635eb6e8a801acdcb68cfbd706b787ccf4aa48d",
+        "contracts/fixtures/negative/derived-without-from.envelope.json": "ea6f53a1e5a6c43c1666fb244e25221de6af781707a5ea0046d679c364736db6",
+        "contracts/fixtures/negative/invalid-refs.submission.json": "25b03e593c8c9909d6b97b367f079923f9ba7853d5fec4d0e60ca6681ba51c3f",
+        "contracts/fixtures/negative/invalid-signature.envelope.json": "ef8c0574f6b5a5fbff5168e8968a77512452a388a9c8489c8c74cec820583b1b",
+        "contracts/fixtures/negative/spoofed-provenance.submission.json": "cf4e37ba9fadfdc51e5939095865906b5059d7589ac9466b3fb8b42a02b7c86c",
+        "contracts/fixtures/negative/unknown-key-id.envelope.json": "28011099f8fff5fd9680fa24569593e5d46247a64ec2da24acf468ad8d7cb9f5",
+        "contracts/fixtures/negative/unknown-payload-type.submission.json": "d707f3092a5893dea7c4ada6f4ea1dedcf5fce205cc6f0eeb396bbdbf3b53ab1",
+        "contracts/fixtures/negative/unknown-schema-version.envelope.json": "c14d069f47776ee3bf02178d6f8a35e17eb530643b3854957b50fe039a67d23c",
+        "contracts/pull-protocol/PROTOCOL.md": "c597b063067fe6c839514e8247ec9141df0c7cab0e40b38df4014c18ad82aa8e",
+        "contracts/pull-protocol/capability-registry.v1.json": "1dc87bc70e6e5e1f1565926d0e884661dc29311e56d5b3ff5c182da8f57a9ac4",
+        "contracts/pull-protocol/job.schema.json": "cd4e874ee1dbf9763b684f6d12b23eff2ad096f0106ae87de29ce7440bea169f",
+        "contracts/schemas/canonical-envelope.schema.json": "ff385ec198af3528c85b407612301fbaee19c6922bf63b6c95737958e062ab64",
+        "contracts/schemas/collector-submission.schema.json": "2eb43ebda50ab35ce01b88a18771432cd3fbda7fd303c1d880df1681b9955a16",
+        "includes/class-agentbadge-check-result.php": "d1badb1f8ef216d0cdf717156b1c9ebcdbc49efdbe91802600c398d5fa3052bb",
+        "includes/class-agentbadge-cloud.php": "4abfbedeacb5e2b5aa1a15fa5a27f05a8deac00f6f726bfbcd6ced5547a5e46e",
+        "includes/class-agentbadge-env.php": "6387e5803d9f5bb6d83c0cd1227dfd8996a63c330c8890fe169548028c991e12",
+        "includes/class-agentbadge-jcs.php": "6bc9e93d5042d6cc19ade607e20c03080a1e2f3d46cd3e4dd42594ad2988b231",
+        "includes/class-agentbadge-key-store.php": "225aaf021c7105fe5809eb6c89833e39d731e1760aa81056c07d44328ee88900",
+        "includes/class-agentbadge-keyset.php": "05f6e94d64f1d5a52c17f46b0e4a6297a16dd5b393609439d5e16c30bdd2ba0b",
+        "includes/class-agentbadge-nonce-store.php": "5175a27004c8f7dd2e55d2c08cf09a93152d29f9a1dee02de9409d376aec34b7",
+        "includes/class-agentbadge-plugin.php": "d5b4bae5fdc9bc5a32240f7ec36873db9799de422137d4647bf6b0bed5cc2d38",
+        "includes/class-agentbadge-pull-executor.php": "afac920664f1327e82568da6d98b36c8663d769933b1238fa809e802c52ad483",
+        "includes/class-agentbadge-pull-runner.php": "4016fc0da9746d40b97c739ac61c07ad746e0dbdb0507f0e4d120066aa395ce1",
+        "includes/class-agentbadge-reporter.php": "316168aefedc31faf9cdd5c88335228623a11b2384ad832fb0dc8dc0dd9dee07",
+        "includes/class-agentbadge-scanner.php": "228b9d739ed0bbf2085911f5d2ba750daf53076739a9086079e33853f8685452",
+        "readme.txt": "733641941a1afa8bae9a6ee1ee6e991c5a78da7571af78729296625c6141e7c6",
+        "templates/admin-page.php": "bfcbb2f6624aa81d603bcd76d0acbc1a08bf26f9347057e8d5fa445152913c06",
+        "uninstall.php": "e63e2567e2fdba00cee58355cb225632ef5c8944118c619cd071002001342569"
+    },
+    "generated_at": "2026-11-27T07:01:37+00:00"
+}
