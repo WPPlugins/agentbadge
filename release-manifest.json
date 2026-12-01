@@ -1,7 +1,7 @@
 {
     "manifest_version": "1",
     "plugin": "agentbadge",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "protocol": {
         "pull": "v1",
         "registry": "contracts/pull-protocol/capability-registry.v1.json"
@@ -11,6 +11,9 @@
         "php": "8.1"
     },
     "changelog": {
+        "0.1.4": [
+            "Browser-bridge verification: on hosts that block server-side checks (anti-bot firewalls), automatic connection now offers a one-click Verify-in-browser step that completes registration and shows the key. The nonce endpoint pins CORS to the AgentBadge Cloud origin."
+        ],
         "0.1.3": [
             "Connect automatically \u2014 one-click free trial registration: no signup, no key copy-paste. The plugin proves control of your site to AgentBadge Cloud and receives a trial key by itself (30 days of self-reports and external scans). The manual key flow stays available for agency-issued keys. Cloud tab shows the key expiry date."
         ],
@@ -28,7 +31,7 @@
     "checksums_sha256": {
         "LICENSE": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
         "SECURITY.md": "7daa1c30800158d68610e4a2ad531a58ecae9bc920ff03e9ef658d86cf5300cf",
-        "agentbadge.php": "4132f429a17cb803e0d6d9f6abb3f4cdd1a150ec3521046b9a704e25e3e8ccfe",
+        "agentbadge.php": "773fa0aa181eaa60f39a72014c01f918848e7ae3ac16f59e2bb183fe620bd7da",
         "assets/admin.js": "89719fc2eeaa457556067b6de4d9e0ef9d9574150238ce7757367e3191f8d4cf",
         "contracts/CONTRACT.md": "1a3cfe587d17597d1d9f99c9d85ae4d7706c207b0868e760cddef97db3dc1ec0",
         "contracts/fixtures/envelopes/backend-verified.envelope.json": "235ed8a38968a474f19468a9ab5dec25049a18d76a8a662dd9986b333dc919c7",
@@ -55,15 +58,15 @@
         "includes/class-agentbadge-key-store.php": "225aaf021c7105fe5809eb6c89833e39d731e1760aa81056c07d44328ee88900",
         "includes/class-agentbadge-keyset.php": "05f6e94d64f1d5a52c17f46b0e4a6297a16dd5b393609439d5e16c30bdd2ba0b",
         "includes/class-agentbadge-nonce-store.php": "5175a27004c8f7dd2e55d2c08cf09a93152d29f9a1dee02de9409d376aec34b7",
-        "includes/class-agentbadge-plugin.php": "509d1c43f44666680636078661c1a24b874b9f08c8bbbfc14e944a5c48a7aba0",
+        "includes/class-agentbadge-plugin.php": "3199dc884d1314a01b181cad377e418fff4090ed8cf53536537719a465ee31db",
         "includes/class-agentbadge-pull-executor.php": "afac920664f1327e82568da6d98b36c8663d769933b1238fa809e802c52ad483",
         "includes/class-agentbadge-pull-runner.php": "4016fc0da9746d40b97c739ac61c07ad746e0dbdb0507f0e4d120066aa395ce1",
-        "includes/class-agentbadge-registration.php": "cb3e6a4422de6a3677bd5d93b51dbc7568740911004c918e9e2cb4dad74a1324",
+        "includes/class-agentbadge-registration.php": "78fab11513155c54c60385454ff432f164a4bc093e2aebf1d8541cc02866533d",
         "includes/class-agentbadge-reporter.php": "316168aefedc31faf9cdd5c88335228623a11b2384ad832fb0dc8dc0dd9dee07",
         "includes/class-agentbadge-scanner.php": "228b9d739ed0bbf2085911f5d2ba750daf53076739a9086079e33853f8685452",
-        "readme.txt": "66fc456558ba3d3ca26ff01c70737fbf3b70ce33e4c1a31d099b4ede8f129516",
-        "templates/admin-page.php": "b6551c2392ddbc85fa4485e62ed73c87c2a2cb89b23d2dbbcfbf7ae90fdf8798",
+        "readme.txt": "a0bdf0b86fdbdc1d9570ec9ecb95baae3e00c69d20aabfc1e903c784b41d2ee0",
+        "templates/admin-page.php": "bca553bc608d5b973f53a1a08f0ca9711d94500a4e38cbf4192c803be0b6ca4f",
         "uninstall.php": "e63e2567e2fdba00cee58355cb225632ef5c8944118c619cd071002001342569"
     },
-    "generated_at": "2026-12-01T16:59:47+00:00"
+    "generated_at": "2026-12-01T20:49:45+00:00"
 }
