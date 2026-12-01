@@ -1,7 +1,7 @@
 {
     "manifest_version": "1",
     "plugin": "agentbadge",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "protocol": {
         "pull": "v1",
         "registry": "contracts/pull-protocol/capability-registry.v1.json"
@@ -11,6 +11,9 @@
         "php": "8.1"
     },
     "changelog": {
+        "0.1.3": [
+            "Connect automatically \u2014 one-click free trial registration: no signup, no key copy-paste. The plugin proves control of your site to AgentBadge Cloud and receives a trial key by itself (30 days of self-reports and external scans). The manual key flow stays available for agency-issued keys. Cloud tab shows the key expiry date."
+        ],
         "0.1.2": [
             "Admin UX: buttons now show a spinner and status text while a request runs \u2014 Connect and Send self-report block on a Cloud call, so the wait is visible. Cloud tab documents the WP-Cron cadence (self-report daily, pull jobs ~10 minutes)."
         ],
@@ -25,7 +28,7 @@
     "checksums_sha256": {
         "LICENSE": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
         "SECURITY.md": "7daa1c30800158d68610e4a2ad531a58ecae9bc920ff03e9ef658d86cf5300cf",
-        "agentbadge.php": "510595f20c934ad9581ae4df81d9b11d7dd08363320641dc71b5b441ce3a09fd",
+        "agentbadge.php": "4132f429a17cb803e0d6d9f6abb3f4cdd1a150ec3521046b9a704e25e3e8ccfe",
         "assets/admin.js": "89719fc2eeaa457556067b6de4d9e0ef9d9574150238ce7757367e3191f8d4cf",
         "contracts/CONTRACT.md": "1a3cfe587d17597d1d9f99c9d85ae4d7706c207b0868e760cddef97db3dc1ec0",
         "contracts/fixtures/envelopes/backend-verified.envelope.json": "235ed8a38968a474f19468a9ab5dec25049a18d76a8a662dd9986b333dc919c7",
@@ -46,20 +49,21 @@
         "contracts/schemas/canonical-envelope.schema.json": "ff385ec198af3528c85b407612301fbaee19c6922bf63b6c95737958e062ab64",
         "contracts/schemas/collector-submission.schema.json": "2eb43ebda50ab35ce01b88a18771432cd3fbda7fd303c1d880df1681b9955a16",
         "includes/class-agentbadge-check-result.php": "d1badb1f8ef216d0cdf717156b1c9ebcdbc49efdbe91802600c398d5fa3052bb",
-        "includes/class-agentbadge-cloud.php": "4abfbedeacb5e2b5aa1a15fa5a27f05a8deac00f6f726bfbcd6ced5547a5e46e",
+        "includes/class-agentbadge-cloud.php": "50717d572df9ccf12069df2ac72ebc8f903a90d7416b1b6964140dba641af8cf",
         "includes/class-agentbadge-env.php": "6387e5803d9f5bb6d83c0cd1227dfd8996a63c330c8890fe169548028c991e12",
         "includes/class-agentbadge-jcs.php": "6bc9e93d5042d6cc19ade607e20c03080a1e2f3d46cd3e4dd42594ad2988b231",
         "includes/class-agentbadge-key-store.php": "225aaf021c7105fe5809eb6c89833e39d731e1760aa81056c07d44328ee88900",
         "includes/class-agentbadge-keyset.php": "05f6e94d64f1d5a52c17f46b0e4a6297a16dd5b393609439d5e16c30bdd2ba0b",
         "includes/class-agentbadge-nonce-store.php": "5175a27004c8f7dd2e55d2c08cf09a93152d29f9a1dee02de9409d376aec34b7",
-        "includes/class-agentbadge-plugin.php": "1fa5504abadf5304243df7aa9901bc535bc525b6de975b3536053136bce231fa",
+        "includes/class-agentbadge-plugin.php": "509d1c43f44666680636078661c1a24b874b9f08c8bbbfc14e944a5c48a7aba0",
         "includes/class-agentbadge-pull-executor.php": "afac920664f1327e82568da6d98b36c8663d769933b1238fa809e802c52ad483",
         "includes/class-agentbadge-pull-runner.php": "4016fc0da9746d40b97c739ac61c07ad746e0dbdb0507f0e4d120066aa395ce1",
+        "includes/class-agentbadge-registration.php": "cb3e6a4422de6a3677bd5d93b51dbc7568740911004c918e9e2cb4dad74a1324",
         "includes/class-agentbadge-reporter.php": "316168aefedc31faf9cdd5c88335228623a11b2384ad832fb0dc8dc0dd9dee07",
         "includes/class-agentbadge-scanner.php": "228b9d739ed0bbf2085911f5d2ba750daf53076739a9086079e33853f8685452",
-        "readme.txt": "c50a0db80a052848a21eaaca5ac0d9e7a1918e1335c96c69d3282d25926a0ad0",
-        "templates/admin-page.php": "9fb7058e79cc5fd095fbb01709f4623c499beadbe2f5382e81cead0a94551382",
+        "readme.txt": "66fc456558ba3d3ca26ff01c70737fbf3b70ce33e4c1a31d099b4ede8f129516",
+        "templates/admin-page.php": "b6551c2392ddbc85fa4485e62ed73c87c2a2cb89b23d2dbbcfbf7ae90fdf8798",
         "uninstall.php": "e63e2567e2fdba00cee58355cb225632ef5c8944118c619cd071002001342569"
     },
-    "generated_at": "2026-11-30T08:40:40+00:00"
+    "generated_at": "2026-12-01T16:59:47+00:00"
 }
